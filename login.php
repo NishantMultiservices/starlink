@@ -46,7 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     <form method="POST" action="">
       <div class="mb-3">
-        <label>username</label>
+        <label>Username</label>
         <input type="username" name="username" class="form-control" required>
       </div>
 

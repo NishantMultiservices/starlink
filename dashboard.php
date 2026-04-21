@@ -1,56 +1,69 @@
 <?php
-session_start();
-
-if (!isset($_SESSION['admin'])) {
-    header("Location: login.php");
-    exit();
-}
+  include("inc/header.php");
+  include("inc/sidebar.php");
 ?>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Dashboard</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body>
-
-<nav class="navbar navbar-dark bg-primary">
-  <div class="container-fluid">
-    <span class="navbar-brand">Dashboard</span>
-    <a href="logout.php" class="btn btn-light btn-sm">Logout</a>
-  </div>
-</nav>
-
-<div class="container mt-4">
-  <h2>Welcome User 👋</h2>
-  <p>This is your dashboard.</p>
-
-  <div class="row mt-4">
-    <div class="col-md-4">
-      <div class="card text-center p-3">
-        <h4>Users</h4>
-        <p>120</p>
+    <section class="content-header">
+      <div class="container-fluid">
+        <h1>Dashboard</h1>
       </div>
-    </div>
+    </section>
 
-    <div class="col-md-4">
-      <div class="card text-center p-3">
-        <h4>Sales</h4>
-        <p>$1,200</p>
+    <section class="content">
+      <div class="container-fluid">
+
+        <!-- Small Boxes -->
+        <div class="row">
+          <div class="col-lg-3 col-6">
+            <div class="small-box bg-info">
+              <div class="inner">
+                <h3>150</h3>
+                <p>Users</p>
+              </div>
+              <div class="icon">
+                <i class="fas fa-users"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-6">
+            <div class="small-box bg-success">
+              <div class="inner">
+                <h3>₹53K</h3>
+                <p>Sales</p>
+              </div>
+              <div class="icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-6">
+            <div class="small-box bg-warning">
+              <div class="inner">
+                <h3>44</h3>
+                <p>Orders</p>
+              </div>
+              <div class="icon">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-6">
+            <div class="small-box bg-danger">
+              <div class="inner">
+                <h3>5</h3>
+                <p>Errors</p>
+              </div>
+              <div class="icon">
+                <i class="fas fa-exclamation-triangle"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
-    </div>
+    </section>
 
-    <div class="col-md-4">
-      <div class="card text-center p-3">
-        <h4>Orders</h4>
-        <p>75</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-</body>
-</html>
+<?php include("inc/footer.php"); ?>
